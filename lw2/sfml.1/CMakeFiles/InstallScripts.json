@@ -1,8 +1,0 @@
-{
-	"InstallScripts" : 
-	[
-		"C:/projects/cpp-lession/lw2/sfml.1/cmake_install.cmake",
-		"C:/projects/cpp-lession/lw2/sfml.1/00/cmake_install.cmake"
-	],
-	"Parallel" : false
-}
